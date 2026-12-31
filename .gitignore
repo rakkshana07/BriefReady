@@ -1,0 +1,28 @@
+
+# Secret API keys
+backend/.env
+
+# Python virtual environment
+backend/venv/
+backend/.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Exclude old backup
+backend/main_backup.py
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
